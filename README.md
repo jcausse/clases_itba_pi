@@ -15,7 +15,9 @@ Si este repositorio les fue de utilidad, agradecería mucho que le dejen una _st
 
 - [**Examenes**](https://github.com/jcausse/clases_itba_pi/blob/main/examenes): Parciales y recuperatorios tomados en cuatrimestres anteriores, en su mayoría resueltos.
 - [**Guias**](https://github.com/jcausse/clases_itba_pi/blob/main/guias): Ejercicios resueltos de las distintas guías de ejercicios oficiales de la cátedra.
+- [**Extras**](https://github.com/jcausse/clases_itba_pi/tree/main/extras): Ejercicios extra y archivos sobre el uso de Git.
 
 ## Contacto
 
 Ante cualquier duda, pueden contactarme via [mail](mailto:jcausse@itba.edu.ar).
+
